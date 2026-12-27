@@ -1,19 +1,26 @@
-### 👋 Hello!
+<p align="center">
+  <a href="https://iag0d.github.io/vampiresonata-portfolio/"><img src="./assets/iag0d.svg" width="184" alt="IaG0D"></a>
+</p>
 
-----
+<h3 align="center">Iago · Engenheiro de Software e Game Designer</h3>
 
-[![Software engineer from Brazil, FiveM and Roblox game developer, always learning new technologies](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=BD93F9&width=500&lines=Software+Engineer+from+Brazil;Game+Developer+%7C+Fivem+%26+Roblox;Always+learning+new+technologies)](https://git.io/typing-svg)
+<p align="center">
+  Tenho 23 anos, sou do Brasil e desenvolvo jogos para <strong>Roblox</strong> e <strong>FiveM</strong>.<br>
+  Sou formado em Engenharia de Software e curso uma pós-graduação em<br>
+  <strong>Inteligência Artificial</strong> com foco em <strong>Machine Learning</strong>.
+</p>
 
-My name is Iago. I'm 22 years old, and I have a degree in Software Engineering from Brazil.
+<p align="center">
+  <strong>Game Design</strong> <code>SSS</code> &nbsp;·&nbsp; Scripting &nbsp;·&nbsp; Modelagem 3D &nbsp;·&nbsp; Animação 3D &nbsp;·&nbsp; VFX &nbsp;·&nbsp; UI
+</p>
 
-![Profile view counter](https://komarev.com/ghpvc/?username=iag0d&color=blueviolet&style=flat-square&label=Profile+Views)
+<p align="center">
+  <a href="https://iag0d.github.io/vampiresonata-portfolio/#trabalhos"><strong>Ver meu portfólio ↗</strong></a>
+</p>
 
-### 📊 GitHub Stats
-
-----
-
-<div align="center">
-
-![Animated snake traversing my GitHub contribution grid](https://raw.githubusercontent.com/iag0d/iag0d/output/github-contribution-grid-snake.svg)
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IaG0D/iag0d/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/IaG0D/iag0d/output/github-contribution-grid-snake.svg" width="680" alt="Cobrinha percorrendo meu histórico de contribuições no GitHub">
+  </picture>
+</p>
